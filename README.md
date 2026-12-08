@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/om-logo.png" width="150" alt="Oumar Mbeguere OM Logo">
+<img src="./om-logo.png" width="150" alt="Oumar Mbeguere OM Logo">
 
 # OUMAR MBEGUERE
 
